@@ -1,0 +1,395 @@
+{
+  "hero": {
+    "firstName": "Hazel Dide",
+    "lastName": "Febrano",
+    "sparkleDescription": "SAYA SEORANG SOFTWARE ENGINEER YANG BERFOKUS MEMBANGUN SOLUSI DIGITAL YANG ANDAL DAN EFISIEN, SERTA TERUS MENGEKSPLORASI BIDANG MEKATRONIKA.",
+    "sparxieDescription": "SAYA SEORANG SOFTWARE ENGINEER YANG BERFOKUS MEMBANGUN SOLUSI DIGITAL YANG ANDAL DAN EFISIEN, SERTA TERUS MENGEKSPLORASI BIDANG MEKATRONIKA.",
+    "sparkleTapeItems": [
+      "SOFTWARE",
+      "MECHATRONICS",
+      "PROGRESS"
+    ],
+    "sparxieTapeItems": [
+      {
+        "word": "SOFTWARE",
+        "suit": "♥︎"
+      },
+      {
+        "word": "MECHATRONICS",
+        "suit": "♦︎"
+      },
+      {
+        "word": "PROGRESS",
+        "suit": "♣︎"
+      }
+    ]
+  },
+  "about": [
+    {
+      "id": "siapa",
+      "title": "SIAPA SAYA?",
+      "body": "Saya adalah Software & Mechatronics Engineer yang merancang sistem cerdas di persimpangan kode dan perangkat keras.",
+      "sparxFile": "01_siapa_saya.md",
+      "syncLabel": "● SYNC 100%",
+      "levelLabel": "LEVEL 01A · IDENTITAS",
+      "offsetClass": "lg:ml-0"
+    },
+    {
+      "id": "perjalanan",
+      "title": "PERJALANAKU",
+      "body": "Menekuni dunia rekayasa teknologi selama 4 tahun, berawal dari fondasi Rekayasa Perangkat Lunak hingga mendalami Mekatronika dan AI.",
+      "sparxFile": "02_perjalananku.log",
+      "syncLabel": "● 4 TAHUN AKTIF",
+      "levelLabel": "LEVEL 01B · REKAM JEJAK",
+      "offsetClass": "lg:ml-[248px]"
+    },
+    {
+      "id": "lakukan",
+      "title": "APA YANG SAYA LAKUKAN",
+      "body": "Saya membangun aplikasi web modern, antarmuka sistem, serta solusi digital interaktif yang fungsional.",
+      "sparxFile": "03_eksekusi_sistem.exe",
+      "syncLabel": "● READY TO BUILD",
+      "levelLabel": "LEVEL 01C · FOKUS KARYA",
+      "offsetClass": "lg:ml-auto"
+    }
+  ],
+  "education": [
+    {
+      "id": "smk",
+      "institution": "SMKN 2 PURWAKARTA",
+      "sparxFile": "akademik_01_smk.edu",
+      "status": "SMK · LULUS",
+      "period": "2023 – 2026",
+      "sparxPeriod": "2023 – 2026",
+      "degree": "SMK · Rekayasa Perangkat Lunak (RPL)",
+      "summary": "Membangun fondasi pemrograman berorientasi objek, perancangan basis data relasional, pengembangan aplikasi web antarmuka modern, serta alur kerja kolaboratif berbasis Git.",
+      "detailNote": "Menyelesaikan proyek praktik kejuruan sistem transaksi perpustakaan digital sekolah (DigiLib) dari perancangan skema SQL hingga antarmuka responsif.",
+      "tagsHeading": "Kompetensi Utama",
+      "tags": [
+        "Full-Stack Web",
+        "Basis Data SQL",
+        "UI/UX Design",
+        "Algoritma Pemrograman"
+      ],
+      "trackPercent": 21
+    },
+    {
+      "id": "upi",
+      "institution": "UNIVERSITAS PENDIDIKAN INDONESIA",
+      "sparxFile": "akademik_02_upi.edu",
+      "status": "JENJANG S1 · AKTIF",
+      "period": "2026 – Sekarang",
+      "sparxPeriod": "2026 – Sekarang",
+      "degree": "S1 Mekatronika dan Kecerdasan Buatan",
+      "summary": "Memulai perjalanan akademik dalam mempelajari integrasi rekayasa elektronika, analisis rangkaian listrik, pemrograman dasar, serta dasar-dasar kecerdasan buatan sebagai fondasi pengembangan sistem cerdas.",
+      "detailNote": "Sedang menempuh semester awal perkuliahan dengan fokus membangun pemahaman pada algoritma dan pemrograman dasar, analisis rangkaian listrik, elektronika, serta matematika teknik.",
+      "tagsHeading": "Fokus Mata Kuliah & Eksplorasi",
+      "tags": [
+        "Algoritma & Pemrograman",
+        "Rangkaian Listrik",
+        "Elektronika",
+        "Matematika Teknik"
+      ],
+      "trackPercent": 72
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-1796223128778",
+      "role": "Software & Electronics Engineering Student · Independent Builder",
+      "org": "Universitas Pendidikan Indonesia (UPI) · Mekatronika & AI",
+      "period": "2026 – Sekarang",
+      "sparxPeriod": "2026 – SEKARANG ● LIVE",
+      "isLive": true,
+      "suitGlyph": "♦︎",
+      "badgeVariant": "rose",
+      "bullets": [
+        "Mengembangkan sistem aplikasi terminal modular berbasis C/C++ dengan implementasi struktur data, manajemen memori, serta algoritma pencarian dan pengurutan kustom.",
+        "Mengeksplorasi analisis rangkaian listrik dan elektronika dasar serta membangun aplikasi web interaktif modern sebagai integrasi fondasi perangkat lunak dan keras."
+      ],
+      "tags": [
+        "C/C++",
+        "Algoritma & Struktur Data",
+        "Elektronika Dasar",
+        "Next.js",
+        "Problem Solving"
+      ]
+    },
+    {
+      "id": "exp-1796223066144",
+      "role": "Full-Stack Web Developer · Proyek UKK (DigiLib)",
+      "org": "SMKN 2 Purwakarta · Rekayasa Perangkat Lunak",
+      "period": "2026",
+      "sparxPeriod": "2026",
+      "isLive": false,
+      "suitGlyph": "♦︎",
+      "badgeVariant": "plum",
+      "bullets": [
+        "Merancang dan mengembangkan sistem transaksi peminjaman buku perpustakaan berbasis web bernama DigiLib sebagai proyek akhir Uji Kompetensi Keahlian (UKK) menggunakan React, Express.js, dan Prisma ORM.",
+        "Membangun arsitektur REST API, pengelolaan basis data relasional untuk katalog buku dan riwayat peminjaman, serta antarmuka transaksi yang terstruktur dan mudah digunakan."
+      ],
+      "tags": [
+        "React",
+        "Express.js",
+        "Prisma ORM",
+        "REST API",
+        "Sistem Perpustakaan",
+        "UKK"
+      ]
+    },
+    {
+      "id": "exp-1",
+      "role": "Digital Marketing Trainee · Telkom DigiUp",
+      "org": "Telkom DigiUp · PT Telkom Indonesia & YPT",
+      "period": "2025",
+      "sparxPeriod": "2025",
+      "isLive": false,
+      "suitGlyph": "♥︎",
+      "badgeVariant": "gold",
+      "bullets": [
+        "Terpilih sebagai peserta program akselerasi talenta digital berbasis standar kompetensi nasional (SKKNI) di bidang pemasaran digital oleh Telkom Indonesia.",
+        "Mempelajari strategi optimasi mesin pencari (SEO), manajemen kampanye media sosial, analisis audiens, serta menyelesaikan studi kasus dan uji kompetensi Digital Marketing."
+      ],
+      "tags": [
+        "Digital Marketing",
+        "SEO",
+        "Content Strategy",
+        "Social Media Marketing",
+        "SKKNI"
+      ]
+    },
+    {
+      "id": "exp-2",
+      "role": "Full-Stack Web Developer Intern (PKL)",
+      "org": "PT Pratama Solusi Teknologi (PST)",
+      "period": "2025",
+      "sparxPeriod": "2025",
+      "suitGlyph": "♥︎",
+      "badgeVariant": "rose",
+      "bullets": [
+        "Merancang dan mengembangkan aplikasi web pencatatan keuangan bernama Credix menggunakan Laravel sebagai backend dan React untuk antarmuka pengguna.",
+        "Mengimplementasikan fitur pencatatan arus kas, manajemen kategori transaksi, serta visualisasi ringkasan keuangan yang responsif selama masa Praktik Kerja Lapangan (PKL)."
+      ],
+      "tags": [
+        "Laravel",
+        "React",
+        "Inertia",
+        "Full-Stack Development",
+        "Keuangan Digital"
+      ],
+      "isLive": false
+    },
+    {
+      "id": "exp-3",
+      "role": "Cyber Security Trainee · Telkom DigiUp",
+      "org": "Telkom DigiUp · PT Telkom Indonesia & YPT",
+      "period": "2024",
+      "sparxPeriod": "2024",
+      "suitGlyph": "♦︎",
+      "badgeVariant": "plum",
+      "bullets": [
+        "Terpilih sebagai peserta pelatihan intensif keamanan siber berbasis standar kompetensi nasional (SKKNI) yang diselenggarakan oleh Telkom Indonesia.",
+        "Mempelajari dasar-dasar pengamanan sistem jaringan, identifikasi kerentanan aplikasi, serta menyelesaikan studi kasus dan uji kompetensi di bidang Cyber Security."
+      ],
+      "tags": [
+        "Cyber Security",
+        "Network Security",
+        "Vulnerability Assessment",
+        "SKKNI"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "software",
+      "title": "SOFTWARE ENGINEER",
+      "spineLines": [
+        "SOFTWARE",
+        "ENGINEER"
+      ],
+      "sparxWindowTitle": "01_software_engineer.exe",
+      "maskName": "Topeng Hitam · Software Engineer",
+      "maskSrc": "/assets/364ec.png",
+      "sparxMascotSrc": "/sparxie/mushroom-white-1.png",
+      "sparxMascotName": "Jamur Kelinci Putih · Software Engineer",
+      "subtitle": "Web & Interface Engineering",
+      "description": "Merancang antarmuka web yang responsif, ekspresif, dan terstruktur rapi mulai dari prototipe visual hingga arsitektur komponen siap pakai.",
+      "tools": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Express.js",
+        "Laravel",
+        "Prisma ORM",
+        "PostgreSQL",
+        "Tailwind CSS",
+        "Git & GitHub",
+        "Figma"
+      ],
+      "metrics": [
+        {
+          "label": "Full-Stack Web Development",
+          "percent": 86
+        },
+        {
+          "label": "Frontend Architecture",
+          "percent": 84
+        },
+        {
+          "label": "Responsive UI & Styling",
+          "percent": 88
+        },
+        {
+          "label": "Backend & REST API Development",
+          "percent": 82
+        },
+        {
+          "label": "Database Design & ORM",
+          "percent": 80
+        },
+        {
+          "label": "Version Control & Collaborative",
+          "percent": 85
+        }
+      ]
+    },
+    {
+      "id": "mechatronics",
+      "title": "MECHATRONICS ENGINEER",
+      "spineLines": [
+        "MECHATRONICS",
+        "ENGINEER"
+      ],
+      "sparxWindowTitle": "02_mechatronics_ai.ino",
+      "maskName": "Topeng Merah · Mechatronics Engineer",
+      "maskSrc": "/assets/608e9.png",
+      "sparxMascotSrc": "/sparxie/mushroom-black.png",
+      "sparxMascotName": "Jamur Kelinci Hitam · Mechatronics Engineer",
+      "subtitle": "Mechatronics, Hardware & Applied AI",
+      "description": "Merangkai skematik elektronika, membaca sinyal sensor analog/digital, menyimulasikan kendali mikrokontroler, dan mengintegrasikan visi komputer.",
+      "tools": [
+        "Proteus Design Suite",
+        "Arduino IDE",
+        "Python",
+        "C/C++",
+        "VSPE",
+        "Termite"
+      ],
+      "metrics": [
+        {
+          "label": "Pemrograman C/C++ & Skrip Python Dasar",
+          "percent": 48
+        },
+        {
+          "label": "Pemrograman Mikrokontroler",
+          "percent": 42
+        },
+        {
+          "label": "Analisis Rangkaian Listrik & Elektronika Dasar",
+          "percent": 38
+        },
+        {
+          "label": "Simulasi Rangkaian & Elektronika",
+          "percent": 34
+        },
+        {
+          "label": "Komunikasi Serial & Debugging",
+          "percent": 30
+        }
+      ]
+    },
+    {
+      "id": "progress",
+      "title": "ON PROGRESS",
+      "spineLines": [
+        "ON",
+        "PROGRESS"
+      ],
+      "sparxWindowTitle": "03_on_progress_lab.wip",
+      "maskName": "Topeng Putih · On Progress",
+      "maskSrc": "/assets/eef7e.png",
+      "sparxMascotSrc": "/sparxie/mushroom-white-2.png",
+      "sparxMascotName": "Jamur Kelinci Putih · On Progress",
+      "subtitle": "Riset Berjalan & Eksplorasi Tahap Berikutnya",
+      "description": "Ranah kapabilitas yang sedang ditempa secara aktif untuk menjembatani model kecerdasan buatan ringan langsung di atas perangkat keras otonom.",
+      "tools": [],
+      "metrics": []
+    }
+  ],
+  "work": [
+    {
+      "id": "digilib",
+      "title": "DigiLib",
+      "category": "web",
+      "categoryLabel": "Aplikasi Web",
+      "year": "2026",
+      "cardRank": "A",
+      "cardSuit": "spade",
+      "suitChar": "♠︎",
+      "description": "Sistem informasi dan transaksi peminjaman buku perpustakaan berbasis web yang dilengkapi manajemen katalog koleksi, pemrosesan sirkulasi anggota, serta dasbor pengelolaan admin secara terintegrasi.",
+      "tags": [
+        "React",
+        "Express.js",
+        "Prisma ORM",
+        "REST API",
+        "MySQL",
+        "Full-Stack"
+      ],
+      "repoUrl": "https://github.com/Sparrkkk11/DigiLib-Sistem-Transaksi-Perpustakaan",
+      "repoLabel": "Repositori DigiLib",
+      "artKind": "digilib",
+      "imageUrl": "/projects/screenshot-2026-12-02-225727-1796227228914.png"
+    },
+    {
+      "id": "project-1796225937087",
+      "title": "Credix",
+      "category": "web",
+      "categoryLabel": "Aplikasi Web",
+      "year": "2025",
+      "cardRank": "K",
+      "cardSuit": "spade",
+      "suitChar": "♠︎",
+      "description": "Aplikasi web pencatatan dan manajemen keuangan pribadi maupun operasional yang dilengkapi fitur pelacakan arus kas (pemasukan dan pengeluaran), pengelompokan kategori transaksi, serta ringkasan laporan keuangan secara terstruktur.",
+      "tags": [
+        "Laravel",
+        "React",
+        "REST API",
+        "MySQL",
+        "Full-Stack"
+      ],
+      "repoUrl": "https://github.com/Sparrkkk11/Credix-Catatan-Keuangan",
+      "repoLabel": "Repositori Credix",
+      "artKind": "digilib",
+      "imageUrl": "/projects/screenshot-2026-12-02-230348-1796227463085.png"
+    },
+    {
+      "id": "isyaraku",
+      "title": "Isyaraku",
+      "category": "ai",
+      "categoryLabel": "Visi Komputer",
+      "year": "2026",
+      "cardRank": "A",
+      "cardSuit": "heart",
+      "suitChar": "♥︎",
+      "description": "Eksperimen pengenalan alfabet BISINDO dari titik-titik tangan menggunakan MediaPipe dan Random Forest.",
+      "tags": [
+        "MediaPipe",
+        "Random Forest"
+      ],
+      "repoUrl": "https://github.com/Sparrkkk11/Isyaraku",
+      "repoLabel": "Repositori Isyaraku",
+      "artKind": "isyaraku"
+    }
+  ],
+  "contact": {
+    "instagramHandle": "@0xffbrn.zel",
+    "instagramUrl": "https://www.instagram.com/0xffbrn.zel/",
+    "linkedinLabel": "Hazel Dide Febrano",
+    "linkedinUrl": "https://www.linkedin.com/in/hazel-dide-febrano-191838406/",
+    "githubHandle": "@Sparrkkk11",
+    "githubUrl": "https://github.com/Sparrkkk11",
+    "email": "hazelfebrano@gmail.com",
+    "footerName": "Hazel Dide Febrano",
+    "footerDisclaimer": "Desain fan-made terinspirasi karakter Sparkle dan Sparxie dari Honkai: Star Rail. Tidak berafiliasi dengan HoYoverse."
+  }
+}

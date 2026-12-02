@@ -1,26 +1,434 @@
+@import "./fonts.css";
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+html {
+  scroll-behavior: smooth;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html[data-scroll-controls] {
+  scrollbar-width: none;
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html[data-scroll-controls]::-webkit-scrollbar {
+  display: none;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: #1e0914;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+body[data-theme-bg="sparxie"],
+html[data-initial-theme="sparxie"] body {
+  background-color: #281311 !important;
+}
+
+/* Prevent Flash of Sparkle when saved theme is Sparxie during SSR hydration */
+html[data-initial-theme="sparxie"] [data-theme="sparkle"][data-theme-hydrated="false"] {
+  opacity: 0;
+}
+
+/* Font helper classes preserving exact Figma font tuples + explicit Consolas fallback */
+.font-cinzel-bold {
+  font-family: 'Cinzel:Bold', var(--font-cinzel), Georgia, serif;
+  font-weight: 700;
+}
+.font-cinzel-regular {
+  font-family: 'Cinzel:Regular', var(--font-cinzel), Georgia, serif;
+  font-weight: 400;
+}
+.font-fauna {
+  font-family: 'Fauna One:Regular', var(--font-fauna-one), Georgia, serif;
+  font-weight: 400;
+}
+.font-rethink-regular {
+  font-family: 'Rethink Sans:Regular', system-ui, sans-serif;
+  font-weight: 400;
+}
+.font-rethink-medium {
+  font-family: 'Rethink Sans:Medium', system-ui, sans-serif;
+  font-weight: 500;
+}
+.font-rethink-bold {
+  font-family: 'Rethink Sans:Bold', system-ui, sans-serif;
+  font-weight: 700;
+}
+.font-rethink-italic {
+  font-family: 'Rethink Sans:Italic', system-ui, sans-serif;
+  font-style: italic;
+  font-weight: 400;
+}
+.font-consolas-regular {
+  font-family: Consolas, 'IBM Plex Mono', 'JetBrains Mono', monospace;
+  font-weight: 400;
+}
+.font-consolas-bold {
+  font-family: Consolas, 'IBM Plex Mono', 'JetBrains Mono', monospace;
+  font-weight: 700;
+}
+
+/* Sparxie theme typography */
+.font-sparx-display {
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.font-sparx-body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+}
+.font-sparx-mono {
+  font-family: 'JetBrains Mono', Consolas, monospace;
+}
+.font-sparx-pixel {
+  font-family: 'Pixelify Sans', 'JetBrains Mono', monospace;
+}
+
+/* Sparkle atmospheric background */
+.sparkle-stage-bg {
+  background-color: #16080f;
+  background-image:
+    radial-gradient(ellipse 55% 580px at 78% 340px, rgba(179, 18, 47, 0.6) 0%, rgba(179, 18, 47, 0) 100%),
+    radial-gradient(ellipse 60% 680px at 12% 1180px, rgba(58, 18, 48, 0.92) 0%, rgba(58, 18, 48, 0) 100%),
+    radial-gradient(ellipse 52% 760px at 82% 42%, rgba(179, 18, 47, 0.34) 0%, rgba(179, 18, 47, 0) 100%),
+    radial-gradient(ellipse 58% 760px at 16% 68%, rgba(72, 20, 52, 0.65) 0%, rgba(72, 20, 52, 0) 100%),
+    radial-gradient(ellipse 55% 720px at 78% 90%, rgba(179, 18, 47, 0.38) 0%, rgba(179, 18, 47, 0) 100%),
+    linear-gradient(105deg, rgb(42, 12, 28) 6%, rgb(22, 8, 15) 50%, rgb(29, 9, 20) 94%);
+}
+
+/* Sparxie Red Rabbit x Neon Pixel Stream background */
+.sparxie-stage-bg {
+  background-color: #281311;
+  background-image:
+    radial-gradient(ellipse 55% 540px at 80% 300px, rgba(167, 51, 70, 0.26) 0%, rgba(40, 19, 17, 0) 100%),
+    radial-gradient(ellipse 50% 640px at 15% 55%, rgba(255, 79, 216, 0.06) 0%, rgba(40, 19, 17, 0) 100%),
+    url("/latar-berlian.svg");
+  background-repeat: no-repeat, no-repeat, repeat;
+  background-size: 100% 100%, 100% 100%, 26.7px 26.7px;
+}
+
+/* Marquee continuous scroll */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 30s linear infinite;
+}
+
+/* Sparkle Hero animated figure motions */
+@keyframes hero-figure-float {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(0deg) scale(1);
+  }
+  35% {
+    transform: translate3d(2px, -9px, 0) rotate(0.65deg) scale(1.008);
+  }
+  70% {
+    transform: translate3d(-2px, -4px, 0) rotate(-0.45deg) scale(1.004);
+  }
+}
+
+@keyframes hero-aura-breathe {
+  0%, 100% {
+    opacity: 0.78;
+    transform: scale(0.97);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes petal-drift {
+  0% {
+    transform: translate3d(0, 14px, 0) rotate(0deg) scale(0.85);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate3d(-26px, -74px, 0) rotate(135deg) scale(1.08);
+    opacity: 0;
+  }
+}
+
+.animate-hero-figure {
+  animation: hero-figure-float 5.6s cubic-bezier(0.42, 0, 0.58, 1) infinite;
+  transform-origin: 50% 92%;
+}
+.animate-hero-aura {
+  animation: hero-aura-breathe 4.4s ease-in-out infinite;
+}
+.animate-petal {
+  animation: petal-drift 6.2s ease-in-out infinite;
+}
+
+/* Sparxie Live Stream animations (box animates, figure stays still!) */
+@keyframes live-dot-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(0.86);
+  }
+}
+
+@keyframes rec-blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0.25;
+  }
+}
+
+@keyframes pixel-heart-rise {
+  0% {
+    transform: translate3d(0, 18px, 0) scale(0.7);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.95;
+    transform: translate3d(-6px, -8px, 0) scale(1);
+  }
+  55% {
+    opacity: 0.88;
+    transform: translate3d(7px, -72px, 0) scale(1.06);
+  }
+  100% {
+    transform: translate3d(-8px, -155px, 0) scale(0.85);
+    opacity: 0;
+  }
+}
+
+@keyframes chat-bubble-in {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.animate-live-pulse {
+  animation: live-dot-pulse 2s ease-in-out infinite;
+}
+.animate-rec-blink {
+  animation: rec-blink 1.2s steps(1) infinite;
+}
+.animate-heart-rise {
+  animation: pixel-heart-rise 3.6s ease-out infinite;
+}
+.animate-chat-in {
+  animation: chat-bubble-in 0.34s cubic-bezier(0.22, 0.88, 0.32, 1) both;
+}
+
+/* Sparxie Playing Card RGB Glitch on Hover ONLY */
+.sparxie-playing-card {
+  background: #f7eee5;
+  border: 3px solid #120808;
+  box-shadow: 8px 8px 0 #a73346;
+  color: #5a1a28;
+  transition: transform 0.22s cubic-bezier(0.2, 0.85, 0.3, 1), box-shadow 0.22s ease;
+}
+.sparxie-playing-card:hover,
+.sparxie-playing-card[data-active-card="true"] {
+  transform: translateY(-6px);
+  box-shadow:
+    -6px 0 0 #ff4fd8,
+    6px 0 0 #4de8ff,
+    0 0 28px rgba(255, 79, 216, 0.34);
+}
+.sparxie-playing-card:hover .sparxie-card-title,
+.sparxie-playing-card[data-active-card="true"] .sparxie-card-title {
+  text-shadow: 2px 0 0 rgba(255, 79, 216, 0.62), -2px 0 0 rgba(77, 232, 255, 0.62);
+}
+
+/* Koi swimming & companion orbit animations */
+@keyframes koi-swim-bob {
+  0%, 100% {
+    transform: translateY(-3px) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(4px) rotate(3.5deg);
+  }
+}
+
+@keyframes koi-companion-orbit-a {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-24deg);
+  }
+  50% {
+    transform: translate3d(-5px, -6px, 0) rotate(-14deg);
+  }
+}
+
+@keyframes koi-companion-orbit-b {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(148deg);
+  }
+  50% {
+    transform: translate3d(5px, 5px, 0) rotate(160deg);
+  }
+}
+
+@keyframes koi-ripple-ring {
+  0% {
+    transform: scale(0.55);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+}
+
+.animate-koi-bob {
+  animation: koi-swim-bob 1.8s ease-in-out infinite;
+}
+.animate-koi-orbit-a {
+  animation: koi-companion-orbit-a 3.4s ease-in-out infinite;
+}
+.animate-koi-orbit-b {
+  animation: koi-companion-orbit-b 3.8s ease-in-out infinite;
+}
+.animate-koi-ripple {
+  animation: koi-ripple-ring 1.6s ease-out infinite;
+}
+
+/* Hammer strike animation on docked scrollbar */
+@keyframes hammer-swing {
+  0% {
+    transform: none;
+  }
+  22% {
+    transform: translate(4px, 6px) rotate(-35deg);
+  }
+  43% {
+    transform: translate(-3px, -40px) rotate(30deg);
+  }
+  65% {
+    transform: translate(2px, -9px) rotate(-10deg);
+  }
+  100% {
+    transform: none;
+  }
+}
+@keyframes mask-impact {
+  0%, 42% {
+    transform: none;
+  }
+  52% {
+    transform: translateY(-9px) rotate(-12deg) scale(1.1, 0.84);
+  }
+  70% {
+    transform: translateY(2px) rotate(7deg) scale(0.96, 1.04);
+  }
+  100% {
+    transform: none;
+  }
+}
+.is-striking .hammer-art-el {
+  animation: hammer-swing 560ms ease-out;
+}
+.is-striking .mask-thumb-el {
+  animation: mask-impact 560ms ease-out;
+}
+
+/* Chibi gentle float */
+@keyframes chibi-bob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+.animate-chibi-bob {
+  animation: chibi-bob 3.8s ease-in-out infinite;
+}
+
+/* Skills Archive: mask swoop from top-right selector to perched card corner */
+@keyframes mask-swoop-to-card {
+  0% {
+    opacity: 0;
+    transform: translate3d(32px, -54px, 0) scale(0.72) rotate(-14deg);
+  }
+  65% {
+    opacity: 1;
+    transform: translate3d(-3px, 4px, 0) scale(1.06) rotate(12deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1) rotate(9deg);
+  }
+}
+
+@keyframes skill-card-reveal {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-mask-swoop {
+  animation: mask-swoop-to-card 460ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-skill-reveal {
+  animation: skill-card-reveal 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Reduced Motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee,
+  .animate-hero-figure,
+  .animate-hero-aura,
+  .animate-petal,
+  .animate-live-pulse,
+  .animate-rec-blink,
+  .animate-heart-rise,
+  .animate-chat-in,
+  .animate-koi-bob,
+  .animate-koi-orbit-a,
+  .animate-koi-orbit-b,
+  .animate-koi-ripple,
+  .animate-chibi-bob,
+  .animate-mask-swoop,
+  .animate-skill-reveal,
+  .is-striking .hammer-art-el,
+  .is-striking .mask-thumb-el {
+    animation: none !important;
+  }
+  .sparxie-playing-card:hover,
+  .sparxie-playing-card[data-active-card="true"] {
+    transform: none;
+    box-shadow: 8px 8px 0 #a73346;
+  }
+  .sparxie-playing-card:hover .sparxie-card-title,
+  .sparxie-playing-card[data-active-card="true"] .sparxie-card-title {
+    text-shadow: none;
+  }
 }

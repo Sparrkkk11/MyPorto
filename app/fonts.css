@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Pixelify+Sans:wght@500;700&display=swap');
+
+@font-face {
+  font-family: 'Cinzel:Bold';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://static.figma.com/font/Cinzel_wght__1") format("woff2");
+}
+
+@font-face {
+  font-family: 'Cinzel:Regular';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://static.figma.com/font/Cinzel_wght__1") format("woff2");
+}
+
+@font-face {
+  font-family: 'Fauna One:Regular';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://static.figma.com/font/FaunaOne-Regular_2") format("woff2");
+}
+
+@font-face {
+  font-family: 'Noto Sans Math:Regular';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://static.figma.com/font/NotoSansMath-Regular_1") format("woff2");
+}
+
+@font-face {
+  font-family: 'Noto Sans Symbols2:Regular';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://static.figma.com/font/NotoSansSymbols2-Regular_5") format("woff2");
+}
+
+@font-face {
+  font-family: 'Noto Sans Symbols:Regular';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://static.figma.com/font/NotoSansSymbols-VF_2") format("woff2");
+}
+
+@font-face {
+  font-family: 'Noto Sans:Regular';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2");
+}
+
+@font-face {
+  font-family: 'Rethink Sans:Bold';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://static.figma.com/font/RethinkSans_wght__1") format("woff2");
+}
+
+@font-face {
+  font-family: 'Rethink Sans:Italic';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://static.figma.com/font/RethinkSans-Italic_wght__1") format("woff2");
+}
+
+@font-face {
+  font-family: 'Rethink Sans:Medium';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://static.figma.com/font/RethinkSans_wght__1") format("woff2");
+}
+
+@font-face {
+  font-family: 'Rethink Sans:Regular';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://static.figma.com/font/RethinkSans_wght__1") format("woff2");
+}
